@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>タフタフ塗装 by T&Mガレージ | 荷台保護・外装タフ仕上げ・塗り分け</title>
+  <meta name="description" content="タフタフ塗装 by T&Mガレージ。荷台の保護コート、外装のタフ仕上げ、塗り分け・テクスチャ・カラーのカスタムまで対応。無料見積・即日相談。">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0e0f12;--bg-soft:#14161b;--card:#0f1218;--acc:#FF7A18;--acc2:#FFB000;--txt:#eef3ff;--muted:#b0bfdc;--line:#292f3e;
+      --rad:14px;--rad-sm:10px;--shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 20% -10%,rgba(255,122,24,.10),transparent),
+      radial-gradient(900px 500px at 110% -10%,rgba(255,176,0,.08),transparent),var(--bg);color:var(--txt);
+      font-family:"Inter","Noto Sans JP",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";line-height:1.6}
+    body{padding-bottom:80px}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+
+    header{position:sticky;top:0;z-index:50;background:rgba(15,17,21,.7);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;gap:10px;align-items:center}
+    .brand-title{font-family:"Bebas Neue","Noto Sans JP","Inter",system-ui;letter-spacing:.5px;font-weight:900;font-size:20px;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.8),0 6px 18px rgba(0,0,0,.45)}
+    .brand-sub{font-weight:800;color:#ffd9a8;letter-spacing:.4px;text-transform:none}
+    .badge{font-size:12px;background:linear-gradient(120deg,var(--acc),var(--acc2));padding:4px 8px;border-radius:999px;color:#00111a}
+    .nav a.btn{padding:10px 14px;border:1px solid var(--line);border-radius:10px}
+    .tel{color:#bde3ff}
+
+    .hero{position:relative;overflow:hidden}
+    .hero .wrap{padding:56px 18px 56px}
+    @media(max-width:1024px){.hero .wrap{padding:8px 12px 20px}}
+    .hgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;grid-template-areas:"text media"}
+    .hgrid > *{min-width:0}
+    .hero-text{grid-area:text}
+    .hero-media{grid-area:media}
+    @media(max-width:1024px){.hgrid{grid-template-columns:1fr;grid-template-areas:"media" "text";row-gap:12px}}
+    h1{font-size:clamp(22px,3vw,36px);line-height:1.15;margin:0 0 10px}
+    .lead{color:var(--muted);font-size:16px;margin:8px 0 22px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btnp{background:linear-gradient(120deg,var(--acc),var(--acc2));color:#012026;padding:12px 18px;border-radius:12px;font-weight:700}
+    .btns{border:1px solid var(--line);padding:12px 16px;border-radius:12px;color:#cde7ff}
+
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,0));border:1px solid var(--line);border-radius:var(--rad);box-shadow:var(--shadow)}
+    section{padding:48px 0;border-top:1px solid var(--line)}
+    h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 18px}
+    .muted{color:var(--muted)}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    @media(max-width:900px){.features{grid-template-columns:1fr}}
+    .feature{padding:18px}
+    .feature h3{margin:4px 0 4px;font-size:18px}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    @media(max-width:900px){.grid-2{grid-template-columns:1fr}}
+
+    .price table{width:100%;border-collapse:separate;border-spacing:0;border-radius:12px;overflow:hidden}
+    .price th,.price td{padding:14px 16px;border-bottom:1px solid var(--line)}
+    .price thead th{background:linear-gradient(120deg,var(--acc),var(--acc2));color:#001116;text-transform:none}
+    .price td:first-child{font-weight:700;display:flex;gap:8px;align-items:center}
+    .price td:nth-child(2){text-align:right;color:#ffc27a;font-weight:800;letter-spacing:.3px}
+    .price tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+    .price tbody tr:hover{background:rgba(255,122,24,.06)}
+    .badge-mini{font-size:11px;padding:2px 6px;border-radius:999px;background:rgba(255,122,24,.18);color:#ffc27a;border:1px solid rgba(255,122,24,.35)}
+    .price td:first-child{font-weight:700}
+    .price td:nth-child(2){text-align:right;color:#ffc27a;font-weight:800;letter-spacing:.3px}
+    .price tbody tr:hover{background:rgba(255,122,24,.06)}
+
+    .flow{counter-reset:step}
+    .flow li{counter-increment:step;list-style:none;display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+    .flow li::before{content:counter(step);display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(120deg,var(--acc),var(--acc2));color:#012026;font-weight:800}
+
+    .faq details{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+    .faq summary{cursor:pointer;font-weight:600}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+    .thumb{aspect-ratio:4/3;background:linear-gradient(135deg,#1a2336,#0f1320);border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;color:#8fb7ff;font-weight:700;overflow:hidden}
+    .thumb img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+    /* Smaller appearance */
+    .hero .thumb{aspect-ratio:16/9;max-height:300px;background:transparent;border:none;margin-bottom:24px}
+    @media(max-width:1024px){.hero .thumb{aspect-ratio:auto;max-height:min(42vh,300px);margin-bottom:8px;overflow:visible;border-radius:10px}}
+    @media(min-width:1100px){.gallery{grid-template-columns:repeat(4,1fr)}}
+    /* Logo in hero */
+    .thumb img.logo{object-fit:contain;padding:8px;background:transparent;border-radius:0 !important;filter:drop-shadow(0 10px 22px rgba(0,0,0,.45)) drop-shadow(0 0 14px rgba(255,122,24,.18))}
+    @media(max-width:1024px){.thumb img.logo{padding:0;width:min(80vw,440px);height:auto;max-width:100%;max-height:100%;margin:0 auto;display:block}}
+    /* Remove card chrome around hero media */
+    .hero .hero-media{background:transparent;border:none;box-shadow:none;padding:0 !important}
+    /* Mobile/Tablet: stack media over text using grid areas */
+    @media(max-width:1024px){
+      .hero .hero-media{margin:0 0 16px 0;display:flex;justify-content:center;align-items:center}
+      .hero .hero-media + .hero-text{margin-top:0}
+      .hero .hero-text,.hero .hero-media{position:relative;z-index:1}
+    }
+    /* Card image wrapper */
+    .imgwrap{aspect-ratio:16/10;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#1a2336,#0f1320)}
+    .imgwrap img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .contact .card{padding:18px}
+    .contact-cta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+    @media(max-width:600px){.contact-cta{grid-template-columns:1fr}}
+
+    footer{padding:40px 0;color:#8aa0c5;border-top:1px solid var(--line)}
+
+    .bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(15,17,21,.85);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+    .bar .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 18px}
+    .bar a{flex:1;text-align:center;padding:12px;border-radius:12px;font-weight:700}
+    .bar .call{background:linear-gradient(120deg,var(--acc),var(--acc2));color:#012026}
+    .bar .line{border:1px solid var(--line);color:#cde7ff}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <span style="width:28px;height:28px;border-radius:8px;background:linear-gradient(120deg,var(--acc),var(--acc2));display:inline-block"></span>
+        <div>
+          <div class="brand-title">タフタフ塗装</div>
+          <small class="brand-sub">by T&Mガレージ</small>
+        </div>
+      </div>
+      <nav>
+        <a href="#contact" class="btn">見積・相談</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hgrid">
+      <div class="card hero-media" style="padding:16px;display:grid;gap:12px">
+        <div class="thumb" style="aspect-ratio:16/10">
+          <img class="logo" src="images/tafutafu-logo.png" alt="タフタフ塗装 by T&Mガレージ ロゴ" loading="lazy" width="1200" height="750">
+        </div>
+      </div>
+      <div class="hero-text">
+        <h1>劣化した塗装をリフレッシュ<br>荷台保護・外装タフ仕上げ・ポイント施工まで</h1>
+        <p class="lead">カラーコーデも自在　あなたの“タフ”を形にします　T&Mガレージ山中が最適プランをご提案します</p>
+        <div class="cta">
+          <a href="#contact" class="btnp">無料見積・相談する</a>
+          <a href="tel:0492756113" class="btns tel">電話: 049-275-6113</a>
+        </div>
+        <p class="muted" style="margin-top:10px">対応エリア: 埼玉・東京・群馬・栃木・千葉 ほか（持込歓迎 / 引取相談可）</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>タフタフ塗装とは</h2>
+      <div class="grid-2">
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/10.JPG" alt="タフプロテクション" loading="lazy" width="800" height="500"></div>
+          <h3>タフプロテクション</h3>
+          <p class="muted">傷・飛び石・紫外線からボディをガード。仕事車やアウトドアでも長くタフに。</p>
+        </div>
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/2.png" alt="質感カスタム" loading="lazy" width="800" height="500"></div>
+          <h3>質感カスタム</h3>
+          <p class="muted">独特のザラ感で無骨な雰囲気に。粗さや色味の調整もご相談ください。</p>
+        </div>
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/8.png" alt="用途別に最適施工" loading="lazy" width="800" height="500"></div>
+          <h3>用途別に最適施工</h3>
+          <p class="muted">荷台・外装パネル・バンパー・フェンダーなど部分施工もOK。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>メニュー</h2>
+      <div class="features">
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/5.png" alt="荷台ベッドライナー" loading="lazy" width="800" height="500"></div>
+          <h3>荷台ベッドライナー</h3>
+          <p class="muted">積載・作業で傷つきやすい荷台を強固に保護。防錆・防滑効果も。</p>
+        </div>
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/3.png" alt="外装フルラプター" loading="lazy" width="800" height="500"></div>
+          <h3>外装フルラプター</h3>
+          <p class="muted">ボディ全体をタフに。無骨な見た目とメンテ容易さが魅力。</p>
+        </div>
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/11.png" alt="部分施工" loading="lazy" width="800" height="500"></div>
+          <h3>部分施工</h3>
+          <p class="muted">バンパー・オーバーフェンダー・ミラー・モールなど、要所だけを保護。</p>
+        </div>
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/8.JPG" alt="塗り分け・ツートン" loading="lazy" width="800" height="500"></div>
+          <h3>塗り分け・ツートン</h3>
+          <p class="muted">純正色×ラプターのツートン、アクセントラインなどの塗り分けに対応。</p>
+        </div>
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/6.png" alt="テクスチャ調整（粗さ・艶）" loading="lazy" width="800" height="500"></div>
+          <h3>テクスチャ調整（粗さ・艶）</h3>
+          <p class="muted">仕上げのザラつき（粒度）や艶感を用途・雰囲気に合わせて最適化。</p>
+        </div>
+        <div class="card feature">
+          <div class="imgwrap"><img src="images/9.JPG" alt="カラーカスタム" loading="lazy" width="800" height="500"></div>
+          <h3>カラーカスタム</h3>
+          <p class="muted">ブラック系はもちろん、カラー指定やロゴ色合わせ等のご要望にも対応。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="price">
+    <div class="wrap">
+      <h2>概算価格（目安）</h2>
+      <p class="muted" style="margin:-6px 0 10px">ラプターライナー全塗装の概算（車格別）と部分施工の目安</p>
+      <div class="card" style="overflow:auto">
+        <table>
+          <thead>
+            <tr><th>メニュー</th><th>目安価格</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>軽・コンパクト <span class="badge-mini">全塗装</span></td><td>20万円</td></tr>
+            <tr><td>中型（プリウス等） <span class="badge-mini">全塗装</span></td><td>25万円</td></tr>
+            <tr><td>大型（ハイエース・ミニバン） <span class="badge-mini">全塗装</span></td><td>30万円</td></tr>
+            <tr><td>部分塗装（バンパー等）</td><td>5万円</td></tr>
+            <tr><td>荷台（車種による）</td><td>7万円〜</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">価格は目安です。現車確認のうえ最適なプランをご案内します。</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>施工の流れ</h2>
+      <div class="card" style="padding:0;overflow:hidden">
+        <img src="images/flow.png" alt="施工の流れ" loading="lazy" style="display:block;width:100%;height:auto">
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>よくある質問</h2>
+      <div class="grid-2">
+        <details class="card"><summary>色や質感は選べますか？</summary><div class="muted">はい。粒度（細かめ〜荒め）、艶（マット〜セミグロス）、カラー指定、塗り分け（ツートン/アクセントライン）まで対応します。用途に合わせて最適な質感をご提案します。</div></details>
+        <details class="card"><summary>どれくらい持ちますか？</summary><div class="muted">使用環境によりますが、傷や紫外線に強く長期での保護が期待できます。メンテも容易です。</div></details>
+        <details class="card"><summary>部分だけでも大丈夫？</summary><div class="muted">バンパー、フェンダー、ミラー、ルーフラックなど部分施工に対応しています。</div></details>
+        <details class="card"><summary>車検は通りますか？</summary><div class="muted">基本的に問題ありませんが、灯火類・反射板・プレート等の保安基準部位は施工範囲から除外します。</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>お問い合わせ</h2>
+      <div class="card" style="margin-bottom:12px;padding:16px">
+        <strong>Instagram</strong>
+        <div class="muted">施工事例・最新情報はこちら</div>
+        <div class="contact-cta" style="margin-top:8px">
+          <a class="btns" href="https://www.instagram.com/tafutafutosou?igsh=MWcxdjZjNmg2dmt0eA%3D%3D&utm_source=qr" target="_blank" rel="noopener">instagram.com/tafutafutosou</a>
+        </div>
+        <div style="margin-top:12px">
+          <!-- フィードウィンドコードの開始 -->
+          <script type="text/javascript" src="https://feed.mikle.com/js/fw-loader.js" preloader-text="Loading" data-fw-param="177140/"></script>
+          <!-- フィードウィンドコードの終了 -->
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 10px">お問い合わせ</h3>
+        <div class="contact-cta">
+          <a class="btnp" href="tel:0492756113">今すぐ電話する</a>
+          <a class="btns" href="https://docs.google.com/forms/d/e/1FAIpQLSdChafUQ1O2FAoJUmKFWhqQ0hgPen2Oaz5sp0_UN7uqwmbsTA/viewform?usp=dialog" target="_blank" rel="noopener">お問い合わせフォーム</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+        <div>
+          <strong>タフタフ塗装</strong> by T&Mガレージ
+          <div class="muted">© <span id="year"></span> T&M Garage. All rights reserved.</div>
+        </div>
+        <div class="muted">古物商・自動車関連業務 取扱あり／事故車・不動車の買取もご相談ください</div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="bar">
+    <div class="wrap">
+      <a class="call" href="tel:0492756113">電話する</a>
+      <a class="line" href="https://docs.google.com/forms/d/e/1FAIpQLSdChafUQ1O2FAoJUmKFWhqQ0hgPen2Oaz5sp0_UN7uqwmbsTA/viewform?usp=dialog" target="_blank" rel="noopener">お問い合わせフォーム</a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
